@@ -81,12 +81,12 @@
 }
 
 input.input {
-	min-height: 2.5rem;
+	min-height: 1.5rem;
 	color: black; /* slightly blacker than body text */
 }
 
 .date-field input {
-	min-height: 2.5rem;
+	min-height: 1.5rem;
 	border: 0;
 	background-color: inherit;
 }

@@ -96,6 +96,7 @@ const SchoolPicker = props => {
                         ...params.inputProps,
                         autoComplete: 'new-password', // disable autocomplete and autofill
                         className: 'input',
+						style: { paddingTop: 0, paddingBottom: 0, minHeight: '1.5rem' }
                     }}
                     autoFocus={props.autoFocus}
                 />
